@@ -1,3 +1,5 @@
+<!-- Copyright (c) 2025 Robotics and AI Institute LLC dba RAI Institute. All rights reserved. -->
+
 ## synchros2 (jazzy) - 1.0.4-1
 
 The packages in the `synchros2` repository were released into the `jazzy` distro by running `/usr/bin/bloom-release --rosdistro jazzy --track jazzy synchros2` on `Wed, 19 Nov 2025 00:00:13 -0000`
