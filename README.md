@@ -10,7 +10,7 @@ These packages were explicitly ignored:
 
 Version of package(s) in repository `synchros2`:
 
-- upstream repository: https://github.com/bdaiinstitute/synchros2.git
+- upstream repository: https://github.com/rai-opensource/synchros2.git
 - release repository: unknown
 - rosdistro version: `null`
 - old version: `1.0.3-1`
@@ -37,8 +37,8 @@ These packages were explicitly ignored:
 
 Version of package(s) in repository `synchros2`:
 
-- upstream repository: https://github.com/bdaiinstitute/synchros2.git
-- release repository: https://github.com/bdaiinstitute/synchros2-release.git
+- upstream repository: https://github.com/rai-opensource/synchros2.git
+- release repository: https://github.com/rai-opensource/synchros2-release.git
 - rosdistro version: `1.0.2-1`
 - old version: `1.0.3-1`
 - new version: `1.0.4-1`
@@ -64,7 +64,7 @@ These packages were explicitly ignored:
 
 Version of package(s) in repository `synchros2`:
 
-- upstream repository: https://github.com/bdaiinstitute/synchros2.git
+- upstream repository: https://github.com/rai-opensource/synchros2.git
 - release repository: unknown
 - rosdistro version: `null`
 - old version: `1.0.2-1`
@@ -91,8 +91,8 @@ These packages were explicitly ignored:
 
 Version of package(s) in repository `synchros2`:
 
-- upstream repository: https://github.com/bdaiinstitute/synchros2.git
-- release repository: https://github.com/bdaiinstitute/synchros2-release.git
+- upstream repository: https://github.com/rai-opensource/synchros2.git
+- release repository: https://github.com/rai-opensource/synchros2-release.git
 - rosdistro version: `1.0.2-1`
 - old version: `1.0.2-1`
 - new version: `1.0.3-1`
@@ -118,7 +118,7 @@ These packages were explicitly ignored:
 
 Version of package(s) in repository `synchros2`:
 
-- upstream repository: https://github.com/bdaiinstitute/synchros2.git
+- upstream repository: https://github.com/rai-opensource/synchros2.git
 - release repository: unknown
 - rosdistro version: `null`
 - old version: `null`
@@ -145,7 +145,7 @@ These packages were explicitly ignored:
 
 Version of package(s) in repository `synchros2`:
 
-- upstream repository: https://github.com/bdaiinstitute/synchros2.git
+- upstream repository: https://github.com/rai-opensource/synchros2.git
 - release repository: unknown
 - rosdistro version: `null`
 - old version: `null`
